@@ -1,9 +1,14 @@
 # Hermes Lab – Automate It With Your Own Agent
 
 **Name:** Adeola Ajayi
+
 **Course:** INF601 – Advanced Programming in Python
+
 **Concentration:** MPS – Cybersecurity
+
 **Assignment:** Hermes Lab
+
+---
 
 ## 1. Project Overview
 
